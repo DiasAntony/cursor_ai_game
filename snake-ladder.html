@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snake & Ladder Game</title>
+    <link rel="stylesheet" href="snake-ladder-style.css">
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-btn">← Back to Menu</a>
+        
+        <header>
+            <h1>🐍 Snake & Ladder</h1>
+            <p class="subtitle">Roll the dice and race to 100!</p>
+        </header>
+        
+        <div class="game-info">
+            <div class="info-item">
+                <span class="label">Player Position:</span>
+                <span id="player-position">1</span>
+            </div>
+            <div class="info-item">
+                <span class="label">Rolls:</span>
+                <span id="rolls">0</span>
+            </div>
+        </div>
+        
+        <div class="board-container">
+            <div id="game-board" class="game-board"></div>
+            <div id="player" class="player">🚶</div>
+        </div>
+        
+        <div class="dice-container">
+            <div id="dice" class="dice">
+                <div class="dice-face">🎲</div>
+            </div>
+            <button id="roll-btn" class="btn btn-primary">Roll Dice</button>
+        </div>
+        
+        <div id="message" class="message"></div>
+        
+        <div id="win-modal" class="modal">
+            <div class="modal-content">
+                <h2>🎉 Congratulations!</h2>
+                <p>You reached the finish!</p>
+                <div class="win-stats">
+                    <p>Total Rolls: <span id="win-rolls"></span></p>
+                </div>
+                <button id="play-again-btn" class="btn btn-primary">Play Again</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="snake-ladder-script.js"></script>
+</body>
+</html>
+

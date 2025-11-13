@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chess Game</title>
+    <link rel="stylesheet" href="chess-style.css">
+</head>
+<body>
+    <div class="container">
+        <a href="index.html" class="back-btn">← Back to Menu</a>
+        
+        <header>
+            <h1>♟️ Chess</h1>
+            <p class="subtitle">Classic strategy game</p>
+        </header>
+        
+        <div class="game-info">
+            <div class="info-item">
+                <span class="label">Current Turn:</span>
+                <span id="current-turn">White</span>
+            </div>
+            <div class="info-item">
+                <span class="label">Status:</span>
+                <span id="game-status">Playing</span>
+            </div>
+        </div>
+        
+        <div class="chess-container">
+            <div class="captured-pieces captured-black">
+                <div class="captured-label">Captured (Black):</div>
+                <div id="captured-black" class="captured-list"></div>
+            </div>
+            
+            <div id="chess-board" class="chess-board"></div>
+            
+            <div class="captured-pieces captured-white">
+                <div class="captured-label">Captured (White):</div>
+                <div id="captured-white" class="captured-list"></div>
+            </div>
+        </div>
+        
+        <div class="controls">
+            <button id="new-game-btn" class="btn btn-primary">New Game</button>
+            <button id="reset-btn" class="btn btn-secondary">Reset</button>
+        </div>
+        
+        <div id="message" class="message"></div>
+        
+        <div id="win-modal" class="modal">
+            <div class="modal-content">
+                <h2 id="modal-title">🎉 Game Over!</h2>
+                <p id="modal-message"></p>
+                <button id="play-again-btn" class="btn btn-primary">New Game</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="chess-script.js"></script>
+</body>
+</html>
+
